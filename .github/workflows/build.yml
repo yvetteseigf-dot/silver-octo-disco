@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          ZIP_FILE="QuickClient-HH55-Aura-from-41MB.zip"
+          ZIP_FILE="QuickClient-ElytraTarget-AutoFirework.zip"
 
           echo "Repository files:"
           ls -lah
